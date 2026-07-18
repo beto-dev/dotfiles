@@ -21,8 +21,10 @@ Configuraciones personales para zsh (Oh My Zsh), tmux y Alacritty.
 - **autojump** (usado por el plugin `autojump` en `zshrc`):
 
   ```sh
-  # Arch / Omarchy
-  sudo pacman -S autojump
+  # Arch / Omarchy (no está en los repos oficiales, requiere AUR)
+  yay -S autojump
+  # o
+  paru -S autojump
 
   # Debian / Ubuntu
   sudo apt install autojump
