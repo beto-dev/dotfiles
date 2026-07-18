@@ -70,7 +70,7 @@ ZSH_THEME="robbyrussell"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git)
+plugins=(git autojump)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -104,6 +104,10 @@ source $ZSH/oh-my-zsh.sh
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
 # Omarchy
+unalias ga gd 2>/dev/null
 source ~/.local/share/omarchy/default/bash/aliases
 source ~/.local/share/omarchy/default/bash/functions
 export SHELL=/bin/zsh
+
+# The next line enables shell command completion for gcloud.
+if [ -f '/home/beto/google-cloud-sdk/completion.zsh.inc' ]; then . '/home/beto/google-cloud-sdk/completion.zsh.inc'; fi
